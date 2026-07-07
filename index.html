@@ -224,6 +224,12 @@
       padding: 0 60px;
     }
 
+    .web-projects-grid {
+      max-width: 980px;
+      margin: 0 auto;
+      grid-template-columns: repeat(auto-fit, minmax(360px, 1fr));
+    }
+
     .project-card {
       background: #161626;
       border-radius: 12px;
@@ -270,12 +276,41 @@
       font-size: 0.95rem;
     }
 
+    .web-projects-grid .project-card {
+      display: block;
+      padding: 1.2rem;
+    }
+
+    .web-projects-grid .project-card > a:first-child {
+      display: block;
+      height: 220px;
+      border-radius: 10px;
+      overflow: hidden;
+      margin-bottom: 1.35rem;
+    }
+
+    .web-projects-grid .project-card img {
+      width: 100%;
+      height: 100%;
+      margin-bottom: 0;
+      object-fit: cover;
+    }
+
+    .web-projects-grid .project-card h3 {
+      margin-top: 0;
+      font-size: 1.25rem;
+    }
+
+    .web-projects-grid .project-card p {
+      font-size: 0.95rem;
+    }
+
     /* Skills Grid */
     .skills-grid {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
       gap: 20px;
-      max-width: 800px;
+      max-width: 920px;
       margin: 0 auto;
       padding: 0 40px;
     }
@@ -285,14 +320,19 @@
     }
     .skill {
       background: #1a1a2e;
-      padding: 15px 20px;
+      padding: 15px 18px;
       border-radius: 12px;
-      text-align: center;
       font-weight: 600;
       color: #fff;
       transition: all 0.3s ease;
       opacity: 0;
       transform: translateY(20px);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      min-height: 72px;
+      text-align: left;
     }
 
     .skill.animate {
@@ -305,6 +345,75 @@
       color: white;
       transform: translateY(-5px);
       box-shadow: 0 10px 20px rgba(161, 91, 255, 0.3);
+    }
+
+    .skill img {
+      width: 24px;
+      height: 24px;
+      object-fit: contain;
+      flex-shrink: 0;
+    }
+
+    .skill span {
+      line-height: 1.25;
+    }
+
+    .skill::before {
+      content: '';
+      width: 24px;
+      height: 24px;
+      background-position: center;
+      background-repeat: no-repeat;
+      background-size: contain;
+      flex-shrink: 0;
+    }
+
+    .skills-grid .skill:nth-child(1)::before {
+      background-image: url('https://cdn.jsdelivr.net/gh/devicons/devicon/icons/photoshop/photoshop-plain.svg');
+    }
+
+    .skills-grid .skill:nth-child(2)::before {
+      background-image: url('https://cdn.jsdelivr.net/gh/devicons/devicon/icons/illustrator/illustrator-plain.svg');
+    }
+
+    .skills-grid .skill:nth-child(3)::before {
+      background-image: url('https://cdn.simpleicons.org/canva/00C4CC');
+    }
+
+    .skills-grid .skill:nth-child(4)::before {
+      background-image: url('https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg');
+    }
+
+    .skills-grid .skill:nth-child(5)::before {
+      background-image: url('https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg');
+    }
+
+    .skills-grid .skill:nth-child(6)::before {
+      background-image: url('https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg');
+    }
+
+    .skills-grid .skill:nth-child(7)::before {
+      background-image: url('https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg');
+    }
+
+    .skills-grid .skill:nth-child(8)::before {
+      background-image: url('https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg');
+    }
+
+    .skills-grid .skill:nth-child(9)::before {
+      background-image: url('https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg');
+    }
+
+    .skills-grid .skill:nth-child(10)::before {
+      background-image: url('https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg');
+    }
+
+    .skills-grid .skill:nth-child(11)::before {
+      background-image: url('https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dot-net/dot-net-original.svg');
+    }
+
+    .skills-grid .skill:nth-child(12)::before {
+      background-image: url('https://cdn.jsdelivr.net/gh/devicons/devicon/icons/microsoftsqlserver/microsoftsqlserver-plain.svg');
     }
 
     /* About Section */
@@ -680,6 +789,15 @@
       .skills-grid {
         grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
       }
+
+      .web-projects-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .web-projects-grid .project-card > a:first-child {
+        min-height: 170px;
+        height: 170px;
+      }
     }
     
     @media (max-width: 480px) {
@@ -810,7 +928,14 @@
     <p class="section-sub">Frontend builds with clean, modern UI</p>
     <div class="web-projects-grid">
       <div class="project-card">
-        <a href="https://studiopixelcraft9-ops.github.io/Webproject/" target="_blank">
+        <a href="https://studiopixelcraft9-ops.github.io/Makhmalnew/" target="_blank" rel="noopener noreferrer">
+          <img src="1.png" alt="Makhmalnew Website">
+        </a>
+        <h3>Makhmalnew Website</h3>
+        <p>Elegant landing page with a polished visual style, clean sections, and a modern brand feel.</p>
+      </div>
+      <div class="project-card">
+        <a href="https://studiopixelcraft9-ops.github.io/Webproject/" target="_blank" rel="noopener noreferrer">
           <img src="Screenshot 2025-08-16 013033.png" alt="Mobile Accessory Project">
         </a>
         <h3>Mobile Accessory Website</h3>
@@ -833,6 +958,9 @@
       <div class="skill">CSS</div>
       <div class="skill">JavaScript</div>
       <div class="skill">React</div>
+      <div class="skill">Node.js</div>
+      <div class="skill">.NET Core</div>
+      <div class="skill">SQL </div>
     </div>
   </section>
 
@@ -868,7 +996,6 @@
       <input id="email" type="email" placeholder="Your Email" required>
       <textarea id="message" placeholder="Your Message" required></textarea>
       <button type="submit">Send Message</button>
-      <div class="note">This opens your email app with all details filled in</div>
     </form>
   </section>
 
@@ -879,7 +1006,7 @@
 
   <!-- Footer -->
   <footer>
-    <p>© <span id="year"></span> Iraj Fatima. All rights reserved.</p>
+    <p>© <span id="year"></span> Areej Fatima. All rights reserved.</p>
   </footer>
 
   <!-- Particles.js library -->
